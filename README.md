@@ -31,6 +31,11 @@ No additional Python packages are required.
 ```bash
 python3 network_reachability.py
 ```
+## Limitations
+
+A failed ICMP connectivity check does not necessarily mean
+that the destination is unavailable. ICMP traffic may be
+blocked or restricted by firewalls or other network devices.
 
 ## Project roadmap
 
