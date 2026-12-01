@@ -33,9 +33,12 @@ python3 network_reachability.py
 ```
 ## Limitations
 
-A failed ICMP connectivity check does not necessarily mean
-that the destination is unavailable. ICMP traffic may be
-blocked or restricted by firewalls or other network devices.
+- Supports only one destination per execution.
+- Does not currently implement input validation, logging or exception handling.
+- Does not analyse packet loss or round-trip time (RTT).
+- A failed ICMP connectivity check does not necessarily indicate that
+  the destination is unavailable. ICMP traffic may be blocked or
+  restricted by firewalls or other network devices.
 
 ## Project roadmap
 
