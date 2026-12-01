@@ -1,2 +1,54 @@
 # python-network-diagnostics
 A Python-based network diagnostics toolkit for connectivity testing, network troubleshooting and infrastructure monitoring.
+# Python Network Diagnostics Toolkit
+
+## Overview
+
+This project aims to develop a collection of Python-based
+network diagnostic tools for network and cloud infrastructure
+troubleshooting.
+
+The project is being developed incrementally as part of my
+professional development in network automation and Python
+programming.
+
+## Current functionality (v0.1.0)
+
+- Accepts an IP address or hostname as user input.
+- Performs a connectivity check using ICMP.
+- Evaluates the exit status of the ping command.
+- Displays the connectivity status.
+- Displays the original ping command output.
+
+## Requirements
+
+- Python 3
+- Linux or macOS
+- ping utility
+
+No additional Python packages are required.
+
+## Usage
+
+```bash
+python3 network_reachability.py
+```
+
+## Project roadmap
+
+- [x] Basic connectivity testing
+- [ ] Input validation
+- [ ] Logging
+- [ ] Exception handling
+- [ ] Multiple destination checks
+- [ ] Packet loss and latency analysis
+- [ ] DNS resolution testing
+- [ ] TCP port connectivity testing
+- [ ] CSV and JSON reporting
+- [ ] Command-line arguments
+- [ ] Concurrent connectivity checks
+- [ ] Automated testing
+
+## Author
+
+Petru Gulian
