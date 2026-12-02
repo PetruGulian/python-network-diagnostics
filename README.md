@@ -55,6 +55,16 @@ python3 network_reachability.py
 - [ ] Concurrent connectivity checks
 - [ ] Automated testing
 
+## Development approach
+
+This project is part of my professional development in Python
+programming and network automation.
+
+I use AI-assisted tools, including ChatGPT, as learning resources
+to understand programming concepts, review code and identify
+potential improvements. I actively participate in implementing
+and testing the project's functionality.
+
 ## Author
 
 Petru Gulian
