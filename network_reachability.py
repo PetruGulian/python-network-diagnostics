@@ -1,7 +1,27 @@
 import subprocess
 
-# Prompt the user to enter an IPv4 address or hostname
-destination = input('Enter an IP address in the form x.x.x.x or a hostname: ')
+# Continue prompting the user until the destination passes basic input validation
+while True:
+
+    # Prompt the user to enter an IPv4 address or hostname
+    # Remove leading and trailing whitespace using strip()
+    destination = input("Enter an IP address in the form x.x.x.x or a hostname: ").strip()
+
+    # Check whether the user entered an empty string
+    if not destination:
+        print("Error: The destination cannot be empty.")
+
+    # Check whether the destination contains any whitespace characters
+    elif any(character.isspace() for character in destination):
+        print("Error: The destination cannot contain whitespace.")
+
+    # Prevent the destination from being interpreted as a command-line option
+    elif destination.startswith("-"):
+        print("Error: The destination cannot start with a hyphen.")
+
+    # Exit the loop when the destination passes all validation checks
+    else:
+        break
 
 # Execute the ping command and send three ICMP Echo Requests
 # capture_output=True captures standard output and standard error
@@ -13,11 +33,11 @@ result = subprocess.run(
 )
 
 # Check the exit status of the ping command
-# A return code of 0 indicates successful execution
+# A return code of 0 indicates a successful ping operation
 if result.returncode == 0:
-    print(f"The domain or IP address {destination} is reachable.")
+    print(f"Destination {destination} responded to ping.")
 else:
-    print(f"The domain or IP address {destination} did not respond to ping, or an error occurred.")
+    print(f"Destination {destination} did not respond to ping, or an error occurred.")
 
 # Print an empty line to improve output readability
 print()
